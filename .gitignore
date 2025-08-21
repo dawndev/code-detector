@@ -1,0 +1,14 @@
+# When updating this file don't forget to update MANIFEST.in
+
+# Python related files
+build/
+*.egg-info/
+__pycache__
+dist/
+# virtual environment
+code-detector-env*/
+
+
+# IDE
+.idea
+.vs*
